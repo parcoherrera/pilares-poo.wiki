@@ -7,7 +7,7 @@
 - Wilmer Salinas
 
 ## Organizador Gráfico:
-![POO](https://github.com/parcoherrera/pilares-poo/assets/149074151/b1ae97bb-6ab1-4589-8d42-349dbfe9c9f2)
+![ProgOrObj](https://github.com/parcoherrera/pilares-poo/assets/149074151/6de062fb-b64b-4750-9db4-c61e5867b161)
 
 ## Reto:
 **Describa y ejemplifique un caso donde aplicaría los 4 pilares de la POO.**
